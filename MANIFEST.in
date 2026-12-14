@@ -1,0 +1,4 @@
+include README.zh-CN.md CITATION.cff LICENSE
+recursive-include docs *.md
+recursive-include examples *.json *.py
+recursive-include tests *.py

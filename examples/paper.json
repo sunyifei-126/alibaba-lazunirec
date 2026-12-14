@@ -1,0 +1,19 @@
+{
+  "width": 256,
+  "heads": 4,
+  "layers": 5,
+  "hidden": 1024,
+  "max_history": 2048,
+  "interests": 8,
+  "retrieval_rank": 8,
+  "ranking_rank": 16,
+  "experts": 14,
+  "top_k": 2,
+  "probe_every": 100,
+  "decay": 0.99,
+  "teacher_temp": 0.5,
+  "student_temp": 0.01,
+  "kd_max": 0.05,
+  "kd_warmup": 5000,
+  "z_weight": 0.001
+}

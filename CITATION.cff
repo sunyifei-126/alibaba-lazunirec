@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the LazUnirec paper when using this method."
+title: "LazUnirec joint retrieval and ranking in PyTorch"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - name: "LazUnirec project contributors"
+preferred-citation:
+  type: article
+  title: "LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation"
+  journal: "arXiv"
+  year: 2026
+  url: "https://arxiv.org/abs/2611.32590"
+  authors:
+    - {family-names: Li, given-names: Xiaodong}
+    - {family-names: Zhang, given-names: Junfeng}
+    - {family-names: Nie, given-names: Shichao}
+    - {family-names: Guo, given-names: Ziyue}
+    - {family-names: Liu, given-names: Yiming}
+    - {family-names: Xu, given-names: Xinxin}
+    - {family-names: Li, given-names: Xurong}
+    - {family-names: Dang, given-names: Jinyuan}
+    - {family-names: Ou, given-names: Zhanming}
+    - {family-names: Yan, given-names: Jianan}
+    - {family-names: Luo, given-names: Tao}
+    - {family-names: Zeng, given-names: Xiaoyi}
